@@ -11,13 +11,8 @@ This library allows the NoIR camera to work in Processing on the Raspberry Pi. A
 There is an issue in using this library on the Raspberry Pi... To be investigated in [issue #33](https://github.com/jansensan/kinetic-cabinet/issues/33).
 
 
-## TBC
-
-1. Enable [OpenGL](http://www.raspberryconnect.com/gamessoftware/item/314-trying_out_opengl_on_raspberry_pi_3)
-1. Install [Java](https://www.raspberrypi.org/blog/oracle-java-on-raspberry-pi/) (required for PixelFlow Processing library).
-
-
 ## Remote Utils
 
 1. Enable [SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/)
-1. Install [VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md)
+1. Install [VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md)  
+Note that accessing the Pi by VNC will not allow to view the camera rendered on GPU.
