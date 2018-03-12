@@ -1,8 +1,8 @@
 1. Install Raspbian
 1. Connect NoIR camera hardware
 1. Enable camera
-    a. Terminal: `sudo raspi-config`
-    b. Interfacing Options > Camera > Enable > Yes
+    a. Terminal: `sudo raspi-config`  
+    b. Interfacing Options > Camera > Enable > Yes  
 1. Install [Processing](https://github.com/processing/processing/wiki/Raspberry-Pi) and [dependencies](https://github.com/jansensan/kinetic-cabinet/wiki/Processing-Development#dependencies)
 
 
