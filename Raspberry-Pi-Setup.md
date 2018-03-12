@@ -1,5 +1,5 @@
 1. Install Raspbian
-1. [Install NoIR camera hardware](https://thepihut.com/products/raspberry-pi-noir-camera-module)
+1. [Install NoIR camera hardware](https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera)
 1. Enable camera  
     a. Terminal: `sudo raspi-config`  
     b. Interfacing Options > Camera > Enable > Yes  
