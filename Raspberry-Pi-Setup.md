@@ -8,7 +8,7 @@
     a. [OpenGL video playback for Processing](https://github.com/gohai/processing-glvideo).  
 This library allows the NoIR camera to work in Processing on the Raspberry Pi. Also, ensure to add `bcm2835_v4l2` in `/etc/modules` so that the camera kernel is loaded and available.  
     b. [PixelFlow](https://github.com/diwi/PixelFlow)  
-There is an issue in using this library on the Raspberry Pi... To be investigated in issue #33.
+There is an issue in using this library on the Raspberry Pi... To be investigated in [issue #33](https://github.com/jansensan/kinetic-cabinet/issues/33).
 
 
 ## TBC
