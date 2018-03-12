@@ -2,7 +2,8 @@
 1. [Install NoIR camera hardware](https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera)
 1. Enable camera  
     a. Terminal: `sudo raspi-config`  
-    b. Interfacing Options > Camera > Enable > Yes  
+    a. Interfacing Options > Camera > Enable > Yes  
+    a. Update to latest firmware: `sudo rpi-update`
 1. Install [Processing](https://github.com/processing/processing/wiki/Raspberry-Pi) and [dependencies](https://github.com/jansensan/kinetic-cabinet/wiki/Processing-Development#dependencies)
 
 
