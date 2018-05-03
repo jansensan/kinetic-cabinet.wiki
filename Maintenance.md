@@ -7,9 +7,9 @@ The piece must be kept clean and spotless during its exhibition.
 
 Use a damp cloth to clean off fingerprints and other marks from the varnished wood.
 
-⚠️ Do not scrub, wipe gently.
-⚠️ Do not splash water on the varnished wood.
-⚠️ Do not use any chemical product to clean the varnished wood.
+⚠️ Do not scrub, wipe gently.  
+⚠️ Do not splash water on the varnished wood.  
+⚠️ Do not use any chemical product to clean the varnished wood.  
 
 
 ### Cleaning the Glass
