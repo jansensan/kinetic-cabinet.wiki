@@ -33,7 +33,23 @@ These instructions will provide guidance as of how to safely open the crate befo
 The crate is meant to be considered in two parts: the front and the back.
 
 - Remove the remaining screws that are circled on the wood.
-- Remove the front part of the crate.
+- Lift and remove the front part of the crate.  
+⚠️ Ensure to life first, so as to not rub the foam on the sculpture.
+
+
+### 4. Clean and fix the sculpture while in the crate bottom
+
+[TODO]
+
+
+### 5. Remove the sculpture from the crate
+
+[TODO]
+
+
+### 6. Install the sculpture on a wall
+
+See the [installation instructions](https://github.com/jansensan/kinetic-cabinet/wiki/Installation).
 
 
 ## Crating
